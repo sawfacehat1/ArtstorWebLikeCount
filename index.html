@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body, html { 
+            margin: 0; padding: 0; overflow: hidden; background: transparent; 
+            display: flex; justify-content: center; align-items: center; height: 100vh; 
+        }
+        .lyket-wrapper { transform: scale(1.4); }
+    </style>
+</head>
+<body>
+    <div id="button-container" class="lyket-wrapper"></div>
+
+    <script src="https://unpkg.com/@lyket/widget@latest/dist/lyket.js?apiKey=pt_0b9c4e0f14a6667fc37d118317d2dd"></script>
+    
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        const paintingId = urlParams.get('id') || 'default-art';
+
+        const container = document.getElementById('button-container');
+        const button = document.createElement('div');
+        button.setAttribute('data-lyket-type', 'like');
+        button.setAttribute('data-lyket-id', paintingId);
+        button.setAttribute('data-lyket-namespace', 'ArtStoR_Final');
+        button.setAttribute('data-lyket-template', 'twitter');
+        
+        container.appendChild(button);
+    </script>
+</body>
+</html>
