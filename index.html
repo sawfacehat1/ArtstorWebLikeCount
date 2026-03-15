@@ -7,7 +7,12 @@
             margin: 0; padding: 0; overflow: hidden; background: transparent; 
             display: flex; justify-content: center; align-items: center; height: 100vh; 
         }
-        .lyket-wrapper { transform: scale(1.4); }
+        .lyket-wrapper { 
+            transform: scale(1.4); 
+            min-width: 150px; 
+            display: flex; 
+            justify-content: center;
+        }
     </style>
 </head>
 <body>
@@ -24,7 +29,6 @@
         button.setAttribute('data-lyket-type', 'like');
         button.setAttribute('data-lyket-id', paintingId);
         button.setAttribute('data-lyket-namespace', 'ArtStoR_Final');
-        button.setAttribute('data-lyket-template', 'twitter');
         
         container.appendChild(button);
     </script>
